@@ -1,0 +1,10 @@
+# SQLite 데이터베이스(사용자 데이터). quotes.json 은 시드이므로 추적합니다.
+quotes.db
+quotes.db-journal
+quotes.db-wal
+quotes.db-shm
+
+# Python / 도구 산출물
+.venv/
+__pycache__/
+.pytest_cache/
